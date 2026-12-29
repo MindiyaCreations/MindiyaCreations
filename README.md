@@ -9,7 +9,6 @@
   <img src="https://img.shields.io/badge/Embedded_Systems-STM32_%7C_Arduino-blue">
   <img src="https://img.shields.io/badge/Firmware-C_%2F_C%2B%2B-00599C">
   <img src="https://img.shields.io/badge/PCB_Design-EAGLE_%7C_Altium-8A1538">
-  <img src="https://img.shields.io/badge/CAD-Fusion_360-F57C00">
   <img src="https://img.shields.io/badge/Team-ZEVEN-orange">
 </p>
 
@@ -17,7 +16,7 @@
 
 ### 👨‍💻 About me
 
-I build **electronics end to end** — from schematic and PCB to firmware, mechanical design and the control software that drives them. Most of my work is hands-on hardware: STM32 and Arduino firmware, sensor fusion, motor control, and boards I design, hand-solder and bring up myself.
+I build **electronics end to end** — from schematic and PCB to firmware and the control software that drives them. Most of my work is hands-on hardware: STM32 and Arduino firmware, sensor fusion, motor control, and boards I design, hand-solder and bring up myself.
 
 - 🤖 Part of **Team ZEVEN**, a robotics team at the University of Moratuwa.
 - 🏆 Two-time **University Category Champion** in 2025 — **Xbotix** and the **Sri Lanka Robotics Challenge (SLRC)**.
@@ -57,11 +56,10 @@ I build **electronics end to end** — from schematic and PCB to firmware, mecha
   <img src="https://img.shields.io/badge/FastLED-111111">
   <img src="https://img.shields.io/badge/EAGLE-FF6C00">
   <img src="https://img.shields.io/badge/Altium-A5915F?logo=altiumdesigner&logoColor=white">
-  <img src="https://img.shields.io/badge/Fusion_360-F57C00?logo=autodesk&logoColor=white">
   <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white">
 </p>
 
-<sub>Embedded C/C++ · real-time control · PID · sensor fusion · motor &amp; stepper drive · analog &amp; mixed-signal design · PCB layout and bring-up · 3D CAD · Python tooling &amp; data analysis.</sub>
+<sub>Embedded C/C++ · real-time control · PID · sensor fusion · motor &amp; stepper drive · analog &amp; mixed-signal design · PCB layout and bring-up · Python tooling &amp; data analysis.</sub>
 
 ---
 
