@@ -47,6 +47,9 @@ I build **electronics end to end** — from schematic and PCB to firmware and th
 | Project | What it is |
 |---|---|
 | ⛽ [**Vehicle Fuel Efficiency Tracker**](https://github.com/MindiyaCreations/vehicle-fuel-efficiency) | A React + Firebase web app that logs fuel fill-ups and tracks real mileage — with Google sign-in, family sharing, fuel-pass QR storage and a charts dashboard. A personal side project. |
+| 🎛️ [**Arduino GUI Controller**](https://github.com/MindiyaCreations/arduino_gui_controller) | A Python desktop GUI that defines and drives Arduino pins live over serial — digital/analog read and write through a tiny serial command protocol. |
+| 📡 [**ESP-201 → ThingsBoard**](https://github.com/MindiyaCreations/esp-201-thingsboard) | ESP8266 (ESP-201) experiments streaming sensor data to a ThingsBoard IoT dashboard over MQTT, with a Python gateway. |
+| 🧪 [**Chemistry Titration Curves**](https://github.com/MindiyaCreations/chemistry_titrations) | Jupyter notebooks that model and plot acid–base titration curves (strong/weak acid & base combinations) with Python. |
 
 ---
 
