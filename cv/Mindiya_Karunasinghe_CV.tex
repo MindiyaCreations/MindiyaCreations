@@ -1,0 +1,251 @@
+%-------------------------
+% Mindiya Karunasinghe - CV
+% Tailored for: UoA Summer Research Scholarship (Assoc. Prof. Duleepa J. Thrimawithana)
+% Based on ATS-friendly-Resume.tex (icons removed so the PDF text stays machine-readable)
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Accent color
+\usepackage{xcolor}
+\definecolor{ACCENT_COLOR}{RGB}{0, 102, 204}
+
+% Sections formatting
+\titleformat{\section}{
+\vspace{-4pt}\scshape\raggedright\large\bfseries\color{ACCENT_COLOR}
+}{}{0em}{}[\color{ACCENT_COLOR}\titlerule \vspace{-5pt}]
+
+% Ensure that generated pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+% Custom commands
+\newcommand{\customItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\customSubHeading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\customProject}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\customSubHeadingContentStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\customSubHeadingContentEnd}{\end{itemize}}
+\newcommand{\customItemListStart}{\begin{itemize}}
+\newcommand{\customItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%-----------HEADING-----------
+\begin{center}
+    {\Huge \scshape \color{ACCENT_COLOR} Mindiya Karunasinghe} \\ \vspace{3pt}
+    \small Sri Lanka
+    ~$|$~ \href{mailto:mindiyak@gmail.com}{\underline{mindiyak@gmail.com}}
+    \\ \vspace{2pt}
+    \href{https://www.linkedin.com/in/mindiya-karunasinghe/}{\underline{linkedin.com/in/mindiya-karunasinghe}}
+    ~$|$~
+    \href{https://github.com/MindiyaCreations}{\underline{github.com/MindiyaCreations}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+Second-year Electronic \& Telecommunication Engineering undergraduate at the University of Moratuwa. Driven to make life easier through electronics and software. Builds power-measurement and grid-monitoring hardware. Work ranges from a production 3-phase power logger to time-synchronized sensing on high-voltage utility lines. Skilled in Altium, LTspice and ESP32/STM32. Seeking summer research in power electronics and wireless power transfer.
+\vspace{-2pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \customSubHeadingContentStart
+    \customSubHeading
+      {University of Moratuwa}{Expected 2029}
+      {B.Sc. Engineering, Electronic \& Telecommunication Engineering}{Moratuwa, Sri Lanka}
+      \customItemListStart
+        \customItem{Semester GPA: 4.00/4.00 (Semester 1), 3.88/4.00 (Semester 2); Dean's List both semesters}
+        \customItem{Department Representative, Semesters 2 \& 3}
+      \customItemListEnd
+
+    \customSubHeading
+      {Royal College, Colombo 07}{2023}
+      {GCE Advanced Level (Mathematics, Physics, Chemistry): 3 A grades}{Colombo, Sri Lanka}
+      \customItemListStart
+        \customItem{Z-score 2.6272; island rank 102 (top 0.28\% nationally)}
+        \customItem{Edexcel International Advanced Level (2022): IT (A*); 100\% in Mathematics units WMA11, WMA12, WMA14, WME01}
+      \customItemListEnd
+  \customSubHeadingContentEnd
+\vspace{-8pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[noitemsep, left=0pt]
+    \item \small \textbf{Hardware:} PCB design (Altium Designer), ESP32, STM32, Arduino, Raspberry Pi, analog active filters, sensor interfacing
+    \item \small \textbf{Firmware \& Software:} C++, Python, LTspice, ROS, Webots, STM32CubeIDE, PyQt5, MySQL, Flutter
+    \item \small \textbf{Protocols:} RS-485, GPIB, UART, sub-GHz RF (RFM69), MQTT, Bluetooth, IoT
+    \item \small \textbf{Test \& Measurement:} PC instrument interfacing and automation: Yokogawa WT1600 power analyser (GPIB), Rohde \& Schwarz FSH6 spectrum analyser (serial)
+    \item \small \textbf{Research Interests:} Power electronics, wireless power transfer, energy monitoring, embedded systems, robotics
+\end{itemize}
+\vspace{-13pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \customSubHeadingContentStart
+
+    \customSubHeading
+      {Junior Engineer}{Aug 2025 -- Present}
+      {Enet Solutions}{Sri Lanka}
+      \customItemListStart
+        \customItem{\textbf{Power Logger (Project Lead):} Led an ESP32-based power logger from concept to production (design, component selection, Altium PCB design, prototyping, testing and firmware) through multiple revisions. It measures 3-phase voltages and 4 CT-based currents (3 phases + neutral) across 3 circuits in a 6-MCB DIN-rail form factor, with RS-485 expansion and a real-time dashboard; received a 200-unit production order from ElectroServe (Pvt) Ltd}
+        \customItem{Built a GPIB-based automated calibration program that calibrates the logger's power-metering ICs against a Yokogawa WT1600 precision power analyser at the CTs' rated load to within 1\% for voltage, current, active, reactive and apparent power, and power factor; verified within 1\% at 0.5$\times$ and 2$\times$ rated load}
+        \customItem{\textbf{Utility Power Line Monitoring (Ongoing Research):} Researching a novel distributed current-monitoring network for high-voltage utility lines: at each monitoring point, three ESP32 nodes (one per line) sample line current via a CT at 5 kHz and align their sample clocks to within one 200~$\mu$s period using a reference node's RFM69 radio packets, with latency compensation and TDMA slots; sets repeat along the route for network-wide fault detection and location}
+        \customItem{\textbf{RF Amplifier Controller (Ongoing):} Designed a controller board in Altium for RF amplifiers with DC fan control and per-amplifier current sensing, controlled from a PC UI; built PC software that drives a Rohde \& Schwarz FSH6 spectrum analyser over a serial link (R\&S FSH-Z37 USB optical cable) to calibrate the amplifiers}
+        \customItem{\textbf{Finagle Weighlink:} Retrofitted industrial weighing scales with an ESP32 plug-in board (Altium) that streams telemetry to a management dashboard and automates inventory reporting; 5 units deployed at Finagle bakery}
+        \customItem{Built an internal management platform for remote firmware control and monitoring of all deployed ESP32 units}
+      \customItemListEnd
+
+    \customSubHeading
+      {Engineering Trainee}{Jan 2020 -- Mar 2022}
+      {Enet Solutions}{Sri Lanka}
+      \customItemListStart
+        \customItem{\textbf{Temperature Monitoring System (Software Developer):} Built during the COVID-19 lockdown, when the government mandated temperature screening of factory employees. Developed Raspberry Pi software that reads FDA-certified temperature-gun measurements with a custom OCR algorithm, so the certified gun is never modified. Logged readings to MySQL through a PyQt5 interface; 17 units deployed across Sri Lanka, India and Bangladesh}
+        \customItem{\textbf{Instant Noodle Packet Cover Alignment (PCB Designer):} Designed the custom control board (Altium) for a Raspberry Pi camera system that monitors packet-cover alignment in real time and signals the production line}
+        \customItem{\textbf{LED Scoreboard (Project Lead):} Led the project and developed the custom PCB and control software for an Ethernet-controlled 8 ft $\times$ 4 ft LED cricket scoreboard for the Ananda College Old Boys' Association, East Coast USA}
+      \customItemListEnd
+
+  \customSubHeadingContentEnd
+\vspace{-10pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \customSubHeadingContentStart
+
+      \customProject
+          {\textbf{5-Band Audio Equalizer, EN2091 Laboratory Practice and Projects} $|$ \emph{Active filters, LTspice, PCB}}
+          {2026}
+          \customItemListStart
+            \customItem{Designed a 5-band equalizer spanning the audio range from 300 Hz to 20 kHz with each band-pass filter built from cascaded multiple-feedback (MFB) active low-pass and high-pass filters}
+            \customItem{Took the design from LTspice simulation to breadboard prototype to a custom PCB}
+            \customItem{Tuned the PCB by playing a 20 Hz--20 kHz frequency sweep from the PC's 3.5 mm speaker output and capturing the response on its microphone input, adjusting trimmers until every band's cutoffs were within 1\% of target}
+          \customItemListEnd
+          \vspace{-13pt}
+
+      \customProject
+          {\textbf{Legged Robot, EN2533 Robot Design \& Competition (1st Place)} $|$ \emph{ESP32, ROS, Webots, Altium}}
+          {2026}
+          \customItemListStart
+            \customItem{Built a quadruped with four five-bar-linkage legs, simulated first in Webots with ROS}
+            \customItem{Designed a custom PCB around an ESP32 and used its wireless link to calibrate the robot}
+            \customItem{Completed line and wall following, ping-pong ball pick-and-place, colour detection and object pushing; only team to finish the task}
+          \customItemListEnd
+          \vspace{-13pt}
+
+    \customSubHeadingContentEnd
+\vspace{3pt}
+
+%-----------HONOURS & AWARDS-----------
+\section{Honours \& Awards}
+\textbf{\small Robotics}
+\begin{itemize}[itemsep=-3pt, topsep=1pt, left=0pt]
+    \item \small Champion, Sri Lanka Robotics Challenge (SLRC) 2025, University Category: youngest team; only team to complete the task
+    \item \small 1st Place, Xbotix 2025, University Category: only team to complete the task; won by 800+ points (out of 1,000)
+    \item \small 1st Runner-Up \& Most Popular Robot, MicroMaze 2.0 2025, University Category: flood-fill maze solver on an STM32F411
+\end{itemize}
+\vspace{-6pt}
+\textbf{\small Competitive Programming}
+\begin{itemize}[itemsep=-3pt, topsep=1pt, left=0pt]
+    \item \small Represented Sri Lanka at the International Olympiad in Informatics (Hungary 2023, Egypt 2024) and the Asia-Pacific Informatics Olympiad (Indonesia 2020, China 2023, China 2024)
+\end{itemize}
+\vspace{-6pt}
+\textbf{\small Innovation}
+\begin{itemize}[itemsep=-3pt, topsep=1pt, left=0pt]
+    \item \small Represented Sri Lanka at the Asia Pacific ICT Alliance (APICTA) Awards (Malaysia 2021)
+    \item \small 1st Place, National Schools Software Competition 2019 (Ministry of Education)
+\end{itemize}
+\vspace{-6pt}
+\textbf{\small Honorary Awards}
+\begin{itemize}[itemsep=-3pt, topsep=1pt, left=0pt]
+    \item \small Best ICT Student Award 2023 (Computer Society of Sri Lanka)
+\end{itemize}
+\vspace{-13pt}
+
+%-----------LEADERSHIP-----------
+\section{Leadership \& Activities}
+    \customSubHeadingContentStart
+
+        \customSubHeading{IEEE Student Branch, University of Moratuwa}{2024 -- Present}{Volunteer}{Moratuwa, Sri Lanka}
+            \customItemListStart
+                \customItem{Events Committee Lead (2026/27); Events Committee Member (2025/26)}
+                \customItem{Program Committee Lead, Robotics Day 2025 and MERCon 2026 Student Volunteers}
+                \customItem{Vice Chairperson, MoraXtreme 10.0 \& IEEEXtreme 19.0 (2024)}
+            \customItemListEnd
+
+        \customSubHeading{E-Club, University of Moratuwa}{2025 -- Present}{Volunteer}{Moratuwa, Sri Lanka}
+            \customItemListStart
+                \customItem{Task Designer University Category, SLRC 2027; Program Committee Member, SLRC 2026}
+                \customItem{Emerging Volunteer Award (2025/26 Term)}
+            \customItemListEnd
+
+        \customSubHeading{Royal College, Colombo 07}{2022 -- 2024}{School Leadership}{Colombo, Sri Lanka}
+            \customItemListStart
+                \customItem{\textbf{Deputy Head Prefect of Academics}, 2023/24: started Olympiad training sessions, after which 3 students represented Sri Lanka and 11 won national awards}
+                \customItem{\textbf{Chairman, Computer Society \& Assistant Chairman, Young Inventors Club}, 2022: led GearUp'22, the first student-organized eSports tournament in Sri Lanka, with 600+ participants, recognized as the school's Most Innovative Project; organized BTUI'22, a national technology session series with 3,000+ participants; ran electronics courses for 100+ participants and mentored 10 student inventors}
+            \customItemListEnd
+
+    \customSubHeadingContentEnd
+\vspace{-10pt}
+
+%-----------REFERENCES-----------
+\section{References}
+\begin{itemize}[leftmargin=0in, label={}, itemsep=4pt]
+    \item \small \textbf{Prof. Ranga Rodrigo}, B.Sc.Eng.Hons. (Moratuwa, Sri Lanka), M.E.Sc., Ph.D. (Western, Canada), SMIEEE \\
+    Professor, Department of Electronic and Telecommunication Engineering, University of Moratuwa, Sri Lanka
+
+    \item \small \textbf{Prof. M.A.K. Lakshman Dissanayake}, Ph.D., D.Sc. \\
+    Research Professor, National Institute of Fundamental Studies, Kandy, and Chancellor, University of Peradeniya, Sri Lanka
+\end{itemize}
+\vspace{4pt}
+\small \textit{Reference contact details available on request.}
+
+\end{document}

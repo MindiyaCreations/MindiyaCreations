@@ -25,6 +25,20 @@ I build **electronics end to end** — from schematic and PCB to firmware and th
 
 ---
 
+### 📄 Résumé / CV
+
+<p align="center">
+  <a href="cv/Mindiya_Karunasinghe_CV.pdf">
+    <img src="cv/preview.png" alt="Mindiya Karunasinghe — CV preview" width="840">
+  </a>
+</p>
+
+<p align="center">
+  <a href="cv/Mindiya_Karunasinghe_CV.pdf"><b>📥 Download my CV (PDF)</b></a>
+</p>
+
+---
+
 ### 🚀 Featured projects
 
 **Autonomous competition robots**
