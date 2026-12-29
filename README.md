@@ -43,6 +43,11 @@ I build **electronics end to end** — from schematic and PCB to firmware and th
 | 🌬️ [**Smart Fan**](https://github.com/MindiyaCreations/Smart-Fan) | A temperature-scheduled AC fan with TRIAC phase control. |
 | 💧 [**Water Level Meter**](https://github.com/MindiyaCreations/water-level-meter) | A buoyancy + load-cell water-level sensor with IoT reporting — *3rd place, Junior Inventor of the Year (IESL) 2019.* |
 
+**Just for fun**
+| Project | What it is |
+|---|---|
+| ⛽ [**Vehicle Fuel Efficiency Tracker**](https://github.com/MindiyaCreations/vehicle-fuel-efficiency) | A React + Firebase web app that logs fuel fill-ups and tracks real mileage — with Google sign-in, family sharing, fuel-pass QR storage and a charts dashboard. A personal side project. |
+
 ---
 
 ### 🛠️ Tech &amp; tools
